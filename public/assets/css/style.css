@@ -6593,3 +6593,7 @@ a.main_btn { display: inline-flex; align-items: center; justify-content: center;
 #objetivos, #conocimiento { background-image: none; }
 @media (max-width: 991.98px) { #hero ~ section { padding-top: 80px !important; padding-bottom: 80px !important; } }
 @media (max-width: 575.98px) { #hero ~ section { padding-top: 64px !important; padding-bottom: 64px !important; } }
+
+/* Hero: la línea superior puede ocupar dos renglones; el subrayado va siempre debajo del texto */
+.home_section .home_content h5 { padding-bottom: 20px; line-height: 1.4; }
+.home_section .home_content h5::before { top: auto; bottom: 0; }
